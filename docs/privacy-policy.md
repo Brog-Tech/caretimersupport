@@ -1,8 +1,8 @@
 # CareTimers Privacy Policy
 
-_Last updated: [date you publish this]_
+_Last updated: December 13, 2026_
 
-CareTimers is made by **[your name or company]**. This policy explains what happens to your information when you use the CareTimers app on iPhone and Apple Watch.
+CareTimers is made by **brogdev**. This policy explains what happens to your information when you use the CareTimers app on iPhone and Apple Watch.
 
 ## The short version
 CareTimers doesn't collect, store or share any of your information. Everything you enter stays on your own devices.
@@ -42,4 +42,4 @@ CareTimers is a tool for healthcare professionals and isn't directed to children
 If this policy changes, we'll update this page and the date above.
 
 ## Contact
-Questions? Email **[your support email]**.
+Questions? Email [support@brogdev.com](mailto:support@brogdev.com).

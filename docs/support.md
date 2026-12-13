@@ -1,6 +1,6 @@
 # CareTimers Support
 
-Need help or have an idea? Email **[your support email]**. We read every message.
+Need help or have an idea? Email [support@brogdev.com](mailto:support@brogdev.com). We read every message.
 
 ## Common questions
 
